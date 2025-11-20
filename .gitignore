@@ -1,0 +1,8 @@
+# .NET build artifacts
+bin/
+obj/
+Migrations/
+.vs/
+**/bin/
+**/obj/
+**/Migrations/
